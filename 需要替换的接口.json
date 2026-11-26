@@ -1,0 +1,342 @@
+取小时线全量股票分页列表
+  POST /api/v1/h5/querySuggestMinuteSymbol
+  /**
+ * RadarSymbolFilterQuery
+ */
+export interface Request {
+    /**
+     * 0买 1卖
+     */
+    buySell?: number;
+    /**
+     * 数据时间
+     */
+    dataTime?: string;
+    /**
+     * 排序字段，格式：字段名 asc/desc,字段名 asc/desc
+     */
+    orderBy?: string;
+    /**
+     * 页码
+     */
+    pageNum?: number;
+    /**
+     * 每页记录数
+     */
+    pageSize?: number;
+    /**
+     * 查询条件
+     */
+    searchValue?: string;
+    /**
+     * 显示个数
+     */
+    top?: number;
+    [property: string]: any;
+}
+
+返回的响应 {
+    "code": "string",
+    "data": {
+        "list": [
+            {
+                "idCard": "string",
+                "stockName": "string",
+                "openDate": "string",
+                "openTime": "string",
+                "closeDate": "string",
+                "closeTime": "string",
+                "openPriceHfq": 0,
+                "pnlPriceHfq": 0,
+                "openPrice": 0,
+                "pnlPct": 0,
+                "strength": 0
+            }
+        ],
+        "total": 0
+    },
+    "msg": "string"
+}
+
+
+
+查询全量股票分页列表  POST
+/api/v1/h5/querySuggestSymbol
+/**
+ * RadarSymbolFilterQuery
+ */
+export interface Request {
+    /**
+     * 0买 1卖
+     */
+    buySell?: number;
+    /**
+     * 数据时间
+     */
+    dataTime?: string;
+    /**
+     * 排序字段，格式：字段名 asc/desc,字段名 asc/desc
+     */
+    orderBy?: string;
+    /**
+     * 页码
+     */
+    pageNum?: number;
+    /**
+     * 每页记录数
+     */
+    pageSize?: number;
+    /**
+     * 查询条件
+     */
+    searchValue?: string;
+    /**
+     * 显示个数
+     */
+    top?: number;
+    [property: string]: any;
+}
+
+返回响应 {
+    "code": "string",
+    "data": {
+        "list": [
+            {
+                "idCard": "string",
+                "stockName": "string",
+                "openDate": "string",
+                "closeDate": "string",
+                "openPriceHfq": 0,
+                "pnlPriceHfq": 0,
+                "openPrice": 0,
+                "pnlPct": 0,
+                "strength": 0
+            }
+        ],
+        "total": 0
+    },
+    "msg": "string"
+}
+
+
+
+取近60日全量收益最好的topK个股票代码  /api/v1/h5/queryTopKSymbol   POST
+
+
+/**
+ * RadarSymbolFilterQuery
+ */
+export interface Request {
+    /**
+     * 0买 1卖
+     */
+    buySell?: number;
+    /**
+     * 数据时间
+     */
+    dataTime?: string;
+    /**
+     * 排序字段，格式：字段名 asc/desc,字段名 asc/desc
+     */
+    orderBy?: string;
+    /**
+     * 页码
+     */
+    pageNum?: number;
+    /**
+     * 每页记录数
+     */
+    pageSize?: number;
+    /**
+     * 查询条件
+     */
+    searchValue?: string;
+    /**
+     * 显示个数
+     */
+    top?: number;
+    [property: string]: any;
+}
+
+{
+    "code": "string",
+    "data": [
+        {
+            "idCard": "string",
+            "stockName": "string",
+            "openDate": "string",
+            "closeDate": "string",
+            "openPriceHfq": 0,
+            "pnlPriceHfq": 0,
+            "openPrice": 0,
+            "pnlPct": 0,
+            "strength": 0
+        }
+    ],
+    "msg": "string"
+}
+
+
+
+取历史全量交易往期记录   /api/v1/h5/queryBuyStock   POST
+/**
+ * RadarSymbolBuySellQuery
+ */
+export interface Request {
+    /**
+     * 0：D信号  1：K信号（按用户确认统一）
+     */
+    buySell?: number;
+    /**
+     * 排序字段，格式：字段名 asc/desc,字段名 asc/desc
+     */
+    orderBy?: string;
+    /**
+     * 页码
+     */
+    pageNum?: number;
+    /**
+     * 每页记录数
+     */
+    pageSize?: number;
+    /**
+     * 数据时间20260716
+     */
+    timestamp?: number;
+    [property: string]: any;
+}
+
+返回响应 {
+    "code": "string",
+    "data": {
+        "list": [
+            {
+                "idCard": "string",
+                "stockName": "string",
+                "openDate": "string",
+                "closeDate": "string",
+                "openPriceHfq": 0,
+                "pnlPriceHfq": 0,
+                "openPrice": 0,
+                "pnlPct": 0,
+                "strength": 0
+            }
+        ],
+        "total": 0
+    },
+    "msg": "string"
+}
+
+
+
+查询近60日全量收益最好的小时topK个股票代码   /api/v1/h5/queryMinuteTopKSymbol   POST
+
+
+/**
+ * RadarSymbolFilterQuery
+ */
+export interface Request {
+    /**
+     * 0买 1卖
+     */
+    buySell?: number;
+    /**
+     * 数据时间
+     */
+    dataTime?: string;
+    /**
+     * 排序字段，格式：字段名 asc/desc,字段名 asc/desc
+     */
+    orderBy?: string;
+    /**
+     * 页码
+     */
+    pageNum?: number;
+    /**
+     * 每页记录数
+     */
+    pageSize?: number;
+    /**
+     * 查询条件
+     */
+    searchValue?: string;
+    /**
+     * 显示个数
+     */
+    top?: number;
+    [property: string]: any;
+}
+
+
+返回响应 {
+    "code": "string",
+    "data": [
+        {
+            "idCard": "string",
+            "stockName": "string",
+            "openDate": "string",
+            "openTime": "string",
+            "closeDate": "string",
+            "closeTime": "string",
+            "openPriceHfq": 0,
+            "pnlPriceHfq": 0,
+            "openPrice": 0,
+            "pnlPct": 0,
+            "strength": 0
+        }
+    ],
+    "msg": "string"
+}   
+
+
+
+取历史小时全量推荐股票  /api/v1/h5/queryMinuteBuyStock   POST
+/**
+ * RadarMinuteBuySellQuery
+ */
+export interface Request {
+    /**
+     * 0：D信号  1：K信号（按用户确认统一）
+     */
+    buySell?: number;
+    /**
+     * 排序字段，格式：字段名 asc/desc,字段名 asc/desc
+     */
+    orderBy?: string;
+    /**
+     * 页码
+     */
+    pageNum?: number;
+    /**
+     * 每页记录数
+     */
+    pageSize?: number;
+    /**
+     * 数据时间20260716
+     */
+    timestamp?: number;
+    [property: string]: any;
+}
+
+返回响应 {
+    "code": "string",
+    "data": {
+        "list": [
+            {
+                "idCard": "string",
+                "stockName": "string",
+                "openDate": "string",
+                "openTime": "string",
+                "closeDate": "string",
+                "closeTime": "string",
+                "openPriceHfq": 0,
+                "pnlPriceHfq": 0,
+                "openPrice": 0,
+                "pnlPct": 0,
+                "strength": 0
+            }
+        ],
+        "total": 0
+    },
+    "msg": "string"
+}   

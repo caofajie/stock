@@ -1,0 +1,1502 @@
+[
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20250702",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20250703",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250704",
+        "buyFlag": -1,
+        "flag": "22222220"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250707",
+        "buyFlag": -1,
+        "flag": "22222200"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250708",
+        "buyFlag": -1,
+        "flag": "22222000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250709",
+        "buyFlag": -1,
+        "flag": "22220000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250710",
+        "buyFlag": -1,
+        "flag": "22200000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250711",
+        "buyFlag": -1,
+        "flag": "22000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250714",
+        "buyFlag": -1,
+        "flag": "20000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250715",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250716",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250717",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250718",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250721",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250722",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250723",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250724",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250725",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250728",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250729",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250730",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250731",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250801",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250804",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250805",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250806",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250807",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250808",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20250811",
+        "buyFlag": 1,
+        "flag": "00000002"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20250812",
+        "buyFlag": 1,
+        "flag": "00000022"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20250813",
+        "buyFlag": 1,
+        "flag": "00000222"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250814",
+        "buyFlag": -1,
+        "flag": "00002220"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250815",
+        "buyFlag": -1,
+        "flag": "00022200"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250818",
+        "buyFlag": -1,
+        "flag": "00222000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250819",
+        "buyFlag": -1,
+        "flag": "02220000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250820",
+        "buyFlag": -1,
+        "flag": "22200000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250821",
+        "buyFlag": -1,
+        "flag": "22000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250822",
+        "buyFlag": -1,
+        "flag": "20000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250825",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250826",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250827",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250828",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250829",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250901",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250902",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250903",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250904",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250905",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250908",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250909",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250910",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250911",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250912",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250915",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250916",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250917",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250918",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250919",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20250922",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20250923",
+        "buyFlag": 1,
+        "flag": "00000002"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20250924",
+        "buyFlag": 1,
+        "flag": "00000022"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20250925",
+        "buyFlag": 1,
+        "flag": "00000222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20250926",
+        "buyFlag": 1,
+        "flag": "00002222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20250929",
+        "buyFlag": 1,
+        "flag": "00022222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20250930",
+        "buyFlag": 1,
+        "flag": "00222222"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251009",
+        "buyFlag": -1,
+        "flag": "02222220"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251010",
+        "buyFlag": -1,
+        "flag": "22222200"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251013",
+        "buyFlag": -1,
+        "flag": "22222000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251014",
+        "buyFlag": -1,
+        "flag": "22220000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251015",
+        "buyFlag": -1,
+        "flag": "22200000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251016",
+        "buyFlag": -1,
+        "flag": "22000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251017",
+        "buyFlag": -1,
+        "flag": "20000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251020",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251021",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251022",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251023",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251024",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251027",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251028",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251029",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251030",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251031",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251103",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251104",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251105",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251106",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251107",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251110",
+        "buyFlag": 1,
+        "flag": "00000002"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251111",
+        "buyFlag": 1,
+        "flag": "00000022"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20251112",
+        "buyFlag": 1,
+        "flag": "00000222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20251113",
+        "buyFlag": 1,
+        "flag": "00002222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20251114",
+        "buyFlag": 1,
+        "flag": "00022222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251117",
+        "buyFlag": 1,
+        "flag": "00222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251118",
+        "buyFlag": 1,
+        "flag": "02222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20251119",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251120",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251121",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20251124",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20251125",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20251126",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251127",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251128",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251201",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251202",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251203",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251204",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251205",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20251208",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251209",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251210",
+        "buyFlag": -1,
+        "flag": "22222220"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251211",
+        "buyFlag": -1,
+        "flag": "22222200"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251212",
+        "buyFlag": -1,
+        "flag": "22222000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251215",
+        "buyFlag": -1,
+        "flag": "22220000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251216",
+        "buyFlag": -1,
+        "flag": "22200000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251217",
+        "buyFlag": -1,
+        "flag": "22000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251218",
+        "buyFlag": -1,
+        "flag": "20000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251219",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251222",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251223",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20251224",
+        "buyFlag": 1,
+        "flag": "00000002"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20251225",
+        "buyFlag": 1,
+        "flag": "00000022"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251226",
+        "buyFlag": 1,
+        "flag": "00000222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20251229",
+        "buyFlag": 1,
+        "flag": "00002222"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251230",
+        "buyFlag": -1,
+        "flag": "00022220"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20251231",
+        "buyFlag": -1,
+        "flag": "00222200"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260105",
+        "buyFlag": -1,
+        "flag": "02222000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260106",
+        "buyFlag": -1,
+        "flag": "22220000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260107",
+        "buyFlag": -1,
+        "flag": "22200000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260108",
+        "buyFlag": -1,
+        "flag": "22000000"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260109",
+        "buyFlag": 1,
+        "flag": "20000002"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260112",
+        "buyFlag": 1,
+        "flag": "00000022"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260113",
+        "buyFlag": 1,
+        "flag": "00000222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260114",
+        "buyFlag": 1,
+        "flag": "00002222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20260115",
+        "buyFlag": 1,
+        "flag": "00022222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20260116",
+        "buyFlag": 1,
+        "flag": "00222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260119",
+        "buyFlag": 1,
+        "flag": "02222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20260120",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260121",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260122",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260123",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260126",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260127",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260128",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260129",
+        "buyFlag": -1,
+        "flag": "22222220"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260130",
+        "buyFlag": -1,
+        "flag": "22222200"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260202",
+        "buyFlag": -1,
+        "flag": "22222000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260203",
+        "buyFlag": -1,
+        "flag": "22220000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260204",
+        "buyFlag": -1,
+        "flag": "22200000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260205",
+        "buyFlag": -1,
+        "flag": "22000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260206",
+        "buyFlag": -1,
+        "flag": "20000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260209",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260210",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260211",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260212",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260213",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260224",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260225",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260226",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260227",
+        "buyFlag": 1,
+        "flag": "00000002"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20260302",
+        "buyFlag": 1,
+        "flag": "00000022"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260303",
+        "buyFlag": -1,
+        "flag": "00000220"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260304",
+        "buyFlag": -1,
+        "flag": "00002200"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260305",
+        "buyFlag": -1,
+        "flag": "00022000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260306",
+        "buyFlag": -1,
+        "flag": "00220000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260309",
+        "buyFlag": -1,
+        "flag": "02200000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260310",
+        "buyFlag": -1,
+        "flag": "22000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260311",
+        "buyFlag": -1,
+        "flag": "20000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260312",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260313",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260316",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260317",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260318",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260319",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260320",
+        "buyFlag": 1,
+        "flag": "00000002"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260323",
+        "buyFlag": 1,
+        "flag": "00000022"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260324",
+        "buyFlag": 1,
+        "flag": "00000222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260325",
+        "buyFlag": 1,
+        "flag": "00002222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260326",
+        "buyFlag": 1,
+        "flag": "00022222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260327",
+        "buyFlag": 1,
+        "flag": "00222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260330",
+        "buyFlag": 1,
+        "flag": "02222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260331",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260401",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260402",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260403",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260407",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260408",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260409",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260410",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260413",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260414",
+        "buyFlag": -1,
+        "flag": "22222220"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260415",
+        "buyFlag": -1,
+        "flag": "22222200"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260416",
+        "buyFlag": -1,
+        "flag": "22222000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260417",
+        "buyFlag": -1,
+        "flag": "22220000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260420",
+        "buyFlag": -1,
+        "flag": "22200000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260421",
+        "buyFlag": -1,
+        "flag": "22000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260422",
+        "buyFlag": -1,
+        "flag": "20000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260423",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260424",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260427",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260428",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260429",
+        "buyFlag": -1,
+        "flag": "00000000"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260430",
+        "buyFlag": 1,
+        "flag": "00000002"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260506",
+        "buyFlag": 1,
+        "flag": "00000022"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260507",
+        "buyFlag": 1,
+        "flag": "00000222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20260508",
+        "buyFlag": 1,
+        "flag": "00002222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260511",
+        "buyFlag": 1,
+        "flag": "00022222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260512",
+        "buyFlag": 1,
+        "flag": "00222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260513",
+        "buyFlag": 1,
+        "flag": "02222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260514",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260515",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260518",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260519",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20260520",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260521",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20260522",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20260525",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20260526",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20260527",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20260528",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260529",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20260601",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20260602",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260603",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260604",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260605",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260608",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260609",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260610",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":1}",
+        "timeStamp": "20260611",
+        "buyFlag": 1,
+        "flag": "22222222"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260612",
+        "buyFlag": -1,
+        "flag": "22222220"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260615",
+        "buyFlag": -1,
+        "flag": "22222200"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260616",
+        "buyFlag": 1,
+        "flag": "22222002"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260617",
+        "buyFlag": 1,
+        "flag": "22220022"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260618",
+        "buyFlag": 1,
+        "flag": "22200222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260622",
+        "buyFlag": 1,
+        "flag": "22002222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":-1}",
+        "timeStamp": "20260623",
+        "buyFlag": 1,
+        "flag": "20022222"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260624",
+        "buyFlag": 1,
+        "flag": "00222222"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260625",
+        "buyFlag": -1,
+        "flag": "02222220"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260626",
+        "buyFlag": -1,
+        "flag": "22222200"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260629",
+        "buyFlag": -1,
+        "flag": "22222000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260630",
+        "buyFlag": -1,
+        "flag": "22220000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260701",
+        "buyFlag": -1,
+        "flag": "22200000"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260702",
+        "buyFlag": 1,
+        "flag": "22000002"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260703",
+        "buyFlag": 1,
+        "flag": "20000022"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260706",
+        "buyFlag": 1,
+        "flag": "00000222"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260707",
+        "buyFlag": -1,
+        "flag": "00002220"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260708",
+        "buyFlag": -1,
+        "flag": "00022200"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260709",
+        "buyFlag": -1,
+        "flag": "00222000"
+    },
+    {
+        "runResult": "{\"KG\":-1,\"BS\":0}",
+        "timeStamp": "20260710",
+        "buyFlag": -1,
+        "flag": "02220000"
+    },
+    {
+        "runResult": "{\"KG\":1,\"BS\":0}",
+        "timeStamp": "20260713",
+        "buyFlag": 1,
+        "flag": "22200002"
+    }
+]
