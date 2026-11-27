@@ -12,11 +12,17 @@ Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://
 
 | Secret | 内容 |
 | --- | --- |
-| `remote_host` | `47.111.155.201`，不带协议和端口；使用 GitHub 中已配置的 Secret |
+| `HOSTIP` | `47.111.155.201`，不带协议和端口 |
 | `HOSTUSER` | SSH 登录用户名 |
 | `CFJ` | SSH 私钥全文，包含 BEGIN/END 行；对应公钥需加入服务器用户的 `~/.ssh/authorized_keys` |
 | `HOSTPORT` | 可选，SSH 端口，默认 `22` |
 | `HOSTKEYPASS` | 可选，SSH 私钥的解密口令 |
+
+上述配置保存到 **Secrets → Repository secrets**。`remote_host` 是部署插件的参数名，它通过 `${{ secrets.HOSTIP }}` 读取服务器地址；无需新增名为 `remote_host` 或 `DEPLOY_HOST` 的 Secret，后者只是工作流内部变量。
+
+若配置保存在 **Settings → Environments → 某个环境** 中，需要在工作流的 `jobs.deploy` 下增加 `environment: 实际环境名称`，或将配置放到上述仓库级别位置。仅创建 Environment 中的配置不会自动提供给此工作流。
+
+修改工作流后，提交并推送到 `main` 触发新的运行，或在 Actions 页面选择 **Run workflow → main**。旧运行的 **Re-run jobs** 仍使用旧提交的工作流；如果只修改了 GitHub 中的 Secrets/Variables 值而没有改脚本，则可以直接重跑旧任务。
 
 使用 Node.js 22、pnpm 10.34.4 和 `pnpm-lock.yaml` 安装依赖，执行 `pnpm build`，构建时读取 `.env.production`。
 
