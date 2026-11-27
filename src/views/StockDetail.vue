@@ -52,7 +52,7 @@
     <!-- 趋势掘金 -->
     <div class="signal-summary">
       <div class="signal-summary-head">
-        <span class="signal-tag">趋势掘金</span>
+        <span class="signal-tag">趋势掘金222</span>
         <button type="button" class="signal-help" aria-label="查看趋势掘金说明" aria-haspopup="dialog" @click="showSignalHelp = true">
           <van-icon name="question-o" size="16" />
         </button>

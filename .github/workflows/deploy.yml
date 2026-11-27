@@ -1,0 +1,71 @@
+name: Build and Deploy Stock
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Serialize deployments so two runs cannot update the website at the same time.
+concurrency:
+  group: stock-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: '10.34.4'
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build production website
+        run: pnpm build
+
+      - name: Validate deployment inputs
+        env:
+          DEPLOY_HOST: ${{ secrets.remote_host }}
+          DEPLOY_USER: ${{ secrets.HOSTUSER }}
+          DEPLOY_KEY: ${{ secrets.CFJ }}
+        run: |
+          test -s dist/index.html
+          for variable in DEPLOY_HOST DEPLOY_USER DEPLOY_KEY; do
+            if [ -z "${!variable}" ]; then
+              echo "::error::Missing required deployment secret: $variable (see README.md)."
+              exit 1
+            fi
+          done
+
+      - name: Deploy to server
+        uses: Burnett01/rsync-deployments@9.0.0
+        with:
+          # Remove stale build files while preserving 1Panel-managed files.
+          switches: -rlvz --delay-updates --delete-delay --exclude=.well-known/ --exclude=.user.ini
+          path: dist/
+          remote_path: /www/stock/dist/
+          remote_host: ${{ secrets.remote_host }}
+          remote_port: ${{ secrets.HOSTPORT || '22' }}
+          remote_user: ${{ secrets.HOSTUSER }}
+          remote_key: ${{ secrets.CFJ }}
+          remote_key_pass: ${{ secrets.HOSTKEYPASS }}
