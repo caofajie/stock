@@ -38,6 +38,9 @@ jobs:
           if [ -z "$DEPLOY_KEY" ]; then
             echo "::error::Missing repository secret: CFJ (SSH private key)."
             missing=1
+          elif [[ "$DEPLOY_KEY" == ssh-* || "$DEPLOY_KEY" == ecdsa-* ]]; then
+            echo "::error::CFJ contains an SSH public key. Replace it with the matching private key, including BEGIN/END lines. Keep the public key in the server user's authorized_keys."
+            missing=1
           fi
           exit "$missing"
 
